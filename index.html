@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#192636">
+    <title>Flying Mr. Dandelion</title>
+    <link rel="icon" href="ic_launcher-web.png">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="game.js"></script>
+  </head>
+  <body>
+    <main class="game" aria-label="Flying Mr. Dandelion">
+      <canvas id="playfield" aria-hidden="true"></canvas>
+      <output id="score" class="game-text" aria-label="Score"></output>
+      <button id="control" type="button" aria-label="Play or flap" aria-describedby="instructions" disabled>
+        <span id="prompt" class="game-text" aria-live="polite">LOADING…</span>
+      </button>
+      <span id="instructions" class="visually-hidden">Tap, click, press Space, or press Up Arrow to play and flap.</span>
+      <a class="banner" href="https://martinteevarga.github.io/Dandelion/" target="_blank" rel="noopener">
+        <img src="assets/gfx/banner.png" width="480" height="75" alt="Play Mr. Dandelion’s Adventures">
+      </a>
+    </main>
+  </body>
+</html>

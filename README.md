@@ -2,6 +2,14 @@
 
 by [Kulíš Android](http://android.kul.is) 
 
+## Play in a browser
+
+[Play Flying Mr. Dandelion on GitHub Pages](https://martinteevarga.github.io/FlyingDandelion/)
+
+From the repository root, start a static server with `python3 -m http.server 8000`. Open `http://localhost:8000` in your browser. The game uses Canvas and standard browser APIs, with no install or build step.
+
+Tap, click, or press Space or Up Arrow to start and flap. Fly through the pillar gaps to score. After a crash, tap or press again to return to the start screen. The high score is saved in your browser.
+
 [Google Play Store link](https://play.google.com/store/apps/details?id=is.kul.flappydandelion) 
 
 ## Source code license
@@ -12,7 +20,7 @@ MIT
 
 (c) 2013-2014 Martin Varga, can't be used without permission. 
 
-## Important
+## Original Android project
 
 Use AndEngine GLES2-AnchorCenter and Box2D Extension from GLES2-AnchorCenter branch. 
 

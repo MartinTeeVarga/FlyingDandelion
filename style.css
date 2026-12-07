@@ -1,0 +1,93 @@
+:root {
+  color-scheme: dark;
+  background: #192636;
+}
+
+body {
+  box-sizing: border-box;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+  place-items: center;
+  overscroll-behavior: none;
+}
+
+.game {
+  position: relative;
+  width: min(100vw, 60vh);
+  width: min(100%, calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 0.6));
+  aspect-ratio: 3 / 5;
+  container-type: inline-size;
+  overflow: hidden;
+  background: #bfd4f2;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+#playfield,
+#control {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#control {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+#control:enabled {
+  cursor: pointer;
+}
+
+.game :focus-visible {
+  outline: 3px solid white;
+  outline-offset: -4px;
+}
+
+.game-text {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  color: white;
+  font: 700 clamp(1rem, 10.42cqw, 3.125rem) / 1.1 Arial, sans-serif;
+  text-align: center;
+  -webkit-text-stroke: 0.05em black;
+  paint-order: stroke fill;
+  pointer-events: none;
+}
+
+#score {
+  top: 25%;
+}
+
+#prompt {
+  top: 75%;
+}
+
+.banner {
+  position: absolute;
+  inset: 0 0 auto;
+  display: block;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
